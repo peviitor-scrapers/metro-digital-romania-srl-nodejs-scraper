@@ -7,14 +7,14 @@
 | CIF | 43319098 |
 | Brand | METRO DIGITAL |
 | Status | activ |
-| Location | MUNICIPIUL BUCUREŞTI, SECTOR 2, ŞOS PIPERA, NR.43, CLĂDIREA A. ÎN COMPLEXUL DE BIROURI FLOREASCA PARK, ET.6 |
+| Location | București |
 | Website | [https://metro.digital](https://metro.digital) |
 | Careers | [https://careers.metro.digital/jobs](https://careers.metro.digital/jobs) |
-| Last Scraped | 2026-12-07 |
+| Last Scraped | 2026-12-08 |
 
 ## Current Job Listings (27)
 
-_Generated: 2026-12-07T18:22:56.421Z_
+_Generated: 2026-12-08T17:37:34.742Z_
 
 ### Transformation Officer – International IT (m/f/d)
 
