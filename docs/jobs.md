@@ -7,14 +7,14 @@
 | CIF | 43319098 |
 | Brand | METRO DIGITAL |
 | Status | activ |
-| Location | București |
+| Location | MUNICIPIUL BUCUREŞTI, SECTOR 2, ŞOS PIPERA, NR.43, CLĂDIREA A. ÎN COMPLEXUL DE BIROURI FLOREASCA PARK, ET.6 |
 | Website | [https://metro.digital](https://metro.digital) |
 | Careers | [https://careers.metro.digital/jobs](https://careers.metro.digital/jobs) |
-| Last Scraped | 2026-12-08 |
+| Last Scraped | 2026-12-09 |
 
-## Current Job Listings (27)
+## Current Job Listings (25)
 
-_Generated: 2026-12-08T17:37:34.742Z_
+_Generated: 2026-12-09T19:55:21.832Z_
 
 ### Transformation Officer – International IT (m/f/d)
 
@@ -168,20 +168,6 @@ _Generated: 2026-12-08T17:37:34.742Z_
 - **URL:** [https://careers.metro.digital/job/it-support-analyst-local-it-and-support-in-soseaua-pipera-43-bucuresti-jid-34715](https://careers.metro.digital/job/it-support-analyst-local-it-and-support-in-soseaua-pipera-43-bucuresti-jid-34715)
 - **Work Mode:** remote
 - **Location:** București
-- **Status:** scraped
-
-### Platform Architect- Procurement
-
-- **URL:** [https://careers.metro.digital/job/platform-architect-procurement-in-soseaua-pipera-43-bucuresti-jid-29901](https://careers.metro.digital/job/platform-architect-procurement-in-soseaua-pipera-43-bucuresti-jid-29901)
-- **Work Mode:** hybrid
-- **Location:** București
-- **Status:** scraped
-
-### Platform Architect- Procurement (m/f/d)
-
-- **URL:** [https://careers.metro.digital/job/platform-architect-procurement-m-f-d-in-schlueterstrasse-5-duesseldorf-jid-29923](https://careers.metro.digital/job/platform-architect-procurement-m-f-d-in-schlueterstrasse-5-duesseldorf-jid-29923)
-- **Work Mode:** hybrid
-- **Location:** România
 - **Status:** scraped
 
 ### AI Consultant - AI & Automation platform (m/f/d)
