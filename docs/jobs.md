@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 2, ŞOS PIPERA, NR.43, CLĂDIREA A. ÎN COMPLEXUL DE BIROURI FLOREASCA PARK, ET.6 |
 | Website | [https://metro.digital](https://metro.digital) |
 | Careers | [https://careers.metro.digital/jobs](https://careers.metro.digital/jobs) |
-| Last Scraped | 2026-12-09 |
+| Last Scraped | 2026-12-10 |
 
-## Current Job Listings (25)
+## Current Job Listings (24)
 
-_Generated: 2026-12-09T19:55:21.832Z_
+_Generated: 2026-12-10T21:55:49.919Z_
 
 ### Transformation Officer – International IT (m/f/d)
 
@@ -96,13 +96,6 @@ _Generated: 2026-12-09T19:55:21.832Z_
 ### Enterprise Architect (m/f/d)
 
 - **URL:** [https://careers.metro.digital/job/enterprise-architect-m-f-d-in-schlueterstrasse-5-duesseldorf-jid-35186](https://careers.metro.digital/job/enterprise-architect-m-f-d-in-schlueterstrasse-5-duesseldorf-jid-35186)
-- **Work Mode:** hybrid
-- **Location:** România
-- **Status:** scraped
-
-### Project Manager - Project & Program Management (m/f/d)
-
-- **URL:** [https://careers.metro.digital/job/project-manager-project-and-program-management-m-f-d-in-schlueterstrasse-5-duesseldorf-jid-35216](https://careers.metro.digital/job/project-manager-project-and-program-management-m-f-d-in-schlueterstrasse-5-duesseldorf-jid-35216)
 - **Work Mode:** hybrid
 - **Location:** România
 - **Status:** scraped
