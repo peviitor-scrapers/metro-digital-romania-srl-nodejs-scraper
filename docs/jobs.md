@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 2, ŞOS PIPERA, NR.43, CLĂDIREA A. ÎN COMPLEXUL DE BIROURI FLOREASCA PARK, ET.6 |
 | Website | [https://metro.digital](https://metro.digital) |
 | Careers | [https://careers.metro.digital/jobs](https://careers.metro.digital/jobs) |
-| Last Scraped | 2026-12-11 |
+| Last Scraped | 2026-12-12 |
 
 ## Current Job Listings (24)
 
-_Generated: 2026-12-11T22:49:46.840Z_
+_Generated: 2026-12-12T21:30:54.782Z_
 
 ### Transformation Officer – International IT (m/f/d)
 
