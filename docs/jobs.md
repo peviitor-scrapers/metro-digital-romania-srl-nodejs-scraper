@@ -14,7 +14,7 @@
 
 ## Current Job Listings (24)
 
-_Generated: 2026-12-16T01:52:47.347Z_
+_Generated: 2026-12-16T16:40:04.987Z_
 
 ### Transformation Officer – International IT (m/f/d)
 
