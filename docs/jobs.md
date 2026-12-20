@@ -10,11 +10,11 @@
 | Location | București |
 | Website | [https://metro.digital](https://metro.digital) |
 | Careers | [https://careers.metro.digital/jobs](https://careers.metro.digital/jobs) |
-| Last Scraped | 2026-12-19 |
+| Last Scraped | 2026-12-20 |
 
 ## Current Job Listings (24)
 
-_Generated: 2026-12-19T11:27:55.979Z_
+_Generated: 2026-12-20T11:36:47.273Z_
 
 ### Transformation Officer – International IT (m/f/d)
 
