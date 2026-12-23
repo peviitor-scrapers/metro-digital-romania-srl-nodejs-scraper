@@ -10,15 +10,15 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 2, ŞOS PIPERA, NR.43, CLĂDIREA A. ÎN COMPLEXUL DE BIROURI FLOREASCA PARK, ET.6 |
 | Website | [https://metro.digital](https://metro.digital) |
 | Careers | [https://careers.metro.digital/jobs](https://careers.metro.digital/jobs) |
-| Last Scraped | 2026-12-22 |
+| Last Scraped | 2026-12-23 |
 
 ## Current Job Listings (25)
 
-_Generated: 2026-12-22T13:27:11.204Z_
+_Generated: 2026-12-23T13:03:19.864Z_
 
-### Technology Engineering Leader (Skill Chapter Lead)
+### Skill Chapter Lead - Procurement and Supply Chain Engineering
 
-- **URL:** [https://careers.metro.digital/job/technology-engineering-leader-skill-chapter-lead-in-soseaua-pipera-nr-43-bucuresti-jid-36089](https://careers.metro.digital/job/technology-engineering-leader-skill-chapter-lead-in-soseaua-pipera-nr-43-bucuresti-jid-36089)
+- **URL:** [https://careers.metro.digital/job/skill-chapter-lead-procurement-and-supply-chain-engineering-in-soseaua-pipera-nr-43-bucuresti-jid-36089](https://careers.metro.digital/job/skill-chapter-lead-procurement-and-supply-chain-engineering-in-soseaua-pipera-nr-43-bucuresti-jid-36089)
 - **Work Mode:** hybrid
 - **Location:** București
 - **Status:** scraped
