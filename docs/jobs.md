@@ -7,14 +7,14 @@
 | CIF | 43319098 |
 | Brand | METRO DIGITAL |
 | Status | activ |
-| Location | MUNICIPIUL BUCUREŞTI, SECTOR 2, ŞOS PIPERA, NR.43, CLĂDIREA A. ÎN COMPLEXUL DE BIROURI FLOREASCA PARK, ET.6 |
+| Location | București |
 | Website | [https://metro.digital](https://metro.digital) |
 | Careers | [https://careers.metro.digital/jobs](https://careers.metro.digital/jobs) |
-| Last Scraped | 2026-12-25 |
+| Last Scraped | 2026-12-26 |
 
 ## Current Job Listings (25)
 
-_Generated: 2026-12-25T13:02:51.332Z_
+_Generated: 2026-12-26T12:23:34.779Z_
 
 ### Skill Chapter Lead - Procurement and Supply Chain Engineering
 
